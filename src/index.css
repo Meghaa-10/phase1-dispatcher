@@ -1,0 +1,169 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FSM Dispatcher Console Design System */
+
+@layer base {
+  :root {
+    /* Core backgrounds */
+    --background: 0 0% 97%;
+    --foreground: 220 20% 15%;
+
+    /* Card surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 15%;
+
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 15%;
+
+    /* Primary - Forest Green (brand) */
+    --primary: 152 45% 18%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - Light gray */
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 220 20% 25%;
+
+    /* Muted */
+    --muted: 220 14% 94%;
+    --muted-foreground: 220 10% 45%;
+
+    /* Accent - Teal */
+    --accent: 168 50% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Destructive */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders */
+    --border: 220 13% 88%;
+    --input: 220 13% 88%;
+    --ring: 152 45% 18%;
+
+    --radius: 0.375rem;
+
+    /* Sidebar - Dark theme */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 220 10% 40%;
+    --sidebar-primary: 152 45% 18%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 152 30% 95%;
+    --sidebar-accent-foreground: 152 45% 18%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 152 45% 18%;
+
+    /* Priority colors */
+    --priority-cso: 0 84% 40%;
+    --priority-p1: 25 95% 53%;
+    --priority-p2: 38 92% 50%;
+    --priority-p3: 48 96% 53%;
+    --priority-p4: 217 91% 60%;
+    --priority-p5: 220 9% 60%;
+
+    /* Notification category colors */
+    --category-ers: 0 84% 60%;
+    --category-assist: 217 91% 60%;
+    --category-spares: 38 92% 50%;
+
+    /* Status colors */
+    --status-open: 220 9% 46%;
+    --status-in-progress: 217 91% 60%;
+    --status-completed: 142 71% 45%;
+    --status-pending: 38 92% 50%;
+
+    /* Header */
+    --header-bg: 152 45% 18%;
+    --header-foreground: 0 0% 100%;
+
+    /* Timeline current time */
+    --timeline-current: 0 84% 60%;
+  }
+
+  .dark {
+    --background: 220 20% 10%;
+    --foreground: 0 0% 95%;
+    --card: 220 20% 13%;
+    --card-foreground: 0 0% 95%;
+    --popover: 220 20% 13%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 152 50% 40%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 15% 20%;
+    --secondary-foreground: 0 0% 90%;
+    --muted: 220 15% 18%;
+    --muted-foreground: 220 10% 55%;
+    --accent: 168 50% 45%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 15% 22%;
+    --input: 220 15% 22%;
+    --ring: 152 50% 40%;
+    --sidebar-background: 220 20% 8%;
+    --sidebar-foreground: 0 0% 80%;
+    --sidebar-primary: 152 50% 40%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 15% 15%;
+    --sidebar-accent-foreground: 0 0% 90%;
+    --sidebar-border: 220 15% 18%;
+    --sidebar-ring: 152 50% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+  }
+  
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: hsl(var(--muted));
+    border-radius: 3px;
+  }
+  
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: hsl(var(--muted-foreground) / 0.3);
+    border-radius: 3px;
+  }
+  
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground) / 0.5);
+  }
+}
+
+/* Leaflet map tooltip overrides */
+.region-tooltip {
+  background: white !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 8px !important;
+  padding: 6px 10px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+  font-family: inherit !important;
+}
+
+.region-tooltip::before {
+  border-top-color: white !important;
+}
+
+/* Fix Leaflet container z-index so it doesn't overlap modals/panels */
+.leaflet-container {
+  z-index: 0 !important;
+  font-family: inherit !important;
+}

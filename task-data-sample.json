@@ -1,0 +1,172 @@
+{
+"tasks": [
+    {
+      "task_id": "T3491",
+      "ticket_id": "INC84231",
+      "notification_type": "Ticket Updated to CSO/MSO priority",
+      "category": "ERS",
+      "priority": "CSO/MSO",
+      "priority_label": "Immediate",
+      "status": "Open",
+      "created_at": "2026-02-24T10:12:00Z",
+      "sla_deadline": "2026-02-24T10:52:00Z",
+      "region": "Leeds",
+      "engineer_name": "Arun",
+      "summary": "Critical ticket escalated to CSO/MSO.",
+      "message": "Ticket INC84231 escalated to CSO/MSO priority in Leeds. Immediate reassignment required.",
+      "is_read": false,
+      "is_new": true,
+      "assignment": {
+        "assigned_to": null,
+        "assigned_at": null,
+        "dispatch_mode": "auto_recommendation_pending"
+      },
+      "skills_required": [
+        "HV Switching",
+        "Substation Maintenance"
+      ],
+      "certifications_required": [
+        "CSO/MSO Authorised"
+      ],
+      "tags": [
+        "critical",
+        "escalation",
+        "ers"
+      ]
+    },
+    {
+      "task_id": "T7718",
+      "ticket_id": "INC56190",
+      "notification_type": "ERS has been requested",
+      "category": "ERS",
+      "priority": "P2",
+      "priority_label": "<8h",
+      "status": "In Progress",
+      "created_at": "2026-02-24T09:21:00Z",
+      "sla_deadline": "2026-02-24T15:05:00Z",
+      "region": "York",
+      "engineer_name": "Kavya",
+      "summary": "Emergency restoration requested for customer outage.",
+      "message": "ERS has been requested for Ticket INC56190 in York by engineer Kavya. Immediate dispatch required.",
+      "is_read": true,
+      "is_new": false,
+      "assignment": {
+        "assigned_to": "NORL101",
+        "assigned_at": "2026-02-24T09:32:00Z",
+        "dispatch_mode": "manual"
+      },
+      "skills_required": [
+        "ERS",
+        "Fault Finding"
+      ],
+      "certifications_required": [
+        "ERS Certified"
+      ],
+      "tags": [
+        "outage",
+        "restoration",
+        "ers"
+      ]
+    },
+    {
+      "task_id": "T2284",
+      "ticket_id": "INC30567",
+      "notification_type": "Ticket Updated",
+      "category": "Assist",
+      "priority": "P3",
+      "priority_label": "<24h",
+      "status": "Open",
+      "created_at": "2026-02-24T08:40:00Z",
+      "sla_deadline": "2026-02-25T04:30:00Z",
+      "region": "Bradford",
+      "engineer_name": null,
+      "summary": "Ticket updated and now waiting technician assignment.",
+      "message": "Ticket INC30567 updated to P3 priority in Bradford. Awaiting technician assignment.",
+      "is_read": false,
+      "is_new": false,
+      "assignment": {
+        "assigned_to": null,
+        "assigned_at": null,
+        "dispatch_mode": "queue"
+      },
+      "skills_required": [
+        "Fault Finding"
+      ],
+      "certifications_required": [
+        "SHEA Power"
+      ],
+      "tags": [
+        "assist",
+        "priority-change",
+        "pending-assignment"
+      ]
+    },
+    {
+      "task_id": "T9402",
+      "ticket_id": "INC77812",
+      "notification_type": "Task Rejected",
+      "category": "Assist",
+      "priority": "P2",
+      "priority_label": "<8h",
+      "status": "Pending",
+      "created_at": "2026-02-24T07:10:00Z",
+      "sla_deadline": "2026-02-24T13:35:00Z",
+      "region": "Huddersfield",
+      "engineer_name": "Rahul",
+      "summary": "Previously assigned task rejected; reassignment required.",
+      "message": "Task T9402 rejected by engineer Rahul on Ticket INC77812 in Huddersfield. Requires reassignment.",
+      "is_read": true,
+      "is_new": false,
+      "assignment": {
+        "assigned_to": null,
+        "assigned_at": null,
+        "dispatch_mode": "reassign"
+      },
+      "skills_required": [
+        "Fault Finding",
+        "Cable Jointing"
+      ],
+      "certifications_required": [
+        "SHEA Power"
+      ],
+      "tags": [
+        "assist",
+        "reassignment"
+      ]
+    },
+    {
+      "task_id": "T1156",
+      "ticket_id": "INC91345",
+      "notification_type": "Critical Spare Request",
+      "category": "Spares",
+      "priority": "P1",
+      "priority_label": "<4h SLA",
+      "status": "Open",
+      "created_at": "2026-02-24T10:05:00Z",
+      "sla_deadline": "2026-02-24T12:20:00Z",
+      "region": "Sheffield",
+      "engineer_name": "Priya",
+      "summary": "Critical spare required to unblock completion.",
+      "message": "Critical spare requested for Task T1156 on Ticket INC91345 by engineer Priya in Sheffield. Blocking task completion.",
+      "is_read": false,
+      "is_new": true,
+      "assignment": {
+        "assigned_to": "NORL110",
+        "assigned_at": "2026-02-24T10:14:00Z",
+        "dispatch_mode": "spare_coordinated"
+      },
+      "skills_required": [
+        "Fault Finding",
+        "Substation Maintenance"
+      ],
+      "certifications_required": [
+        "SHEA Power"
+      ],
+      "tags": [
+        "spares",
+        "blocking",
+        "urgent"
+      ]
+    }
+  ]
+}
